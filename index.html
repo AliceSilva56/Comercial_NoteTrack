@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <title>NoteTrack – Notas com histórico de commits</title>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Organize suas ideias com histórico de commits. Acompanhe a evolução das suas notas como se fossem código." />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css" />
+    <script type="module" src="script.js"></script>
+  </head>
+  <body>
+    <!-- Hero Section -->
+    <section class="hero">
+      <nav class="nav-header">
+        <div class="nav-content">
+          <div class="logo">NoteTrack</div>
+          <div class="nav-links">
+            <a href="#features">Recursos</a>
+            <a href="#how-it-works">Como funciona</a>
+            <a href="#who-is-it-for">Para quem é</a>
+            <a href="#cta" class="btn-primary">Começar agora</a>
+          </div>
+        </div>
+      </nav>
+
+      <div class="hero-content">
+        <h1>NoteTrack – Notas com histórico de commits</h1>
+        <p class="hero-subtitle">Acompanhe a evolução das suas ideias como se fossem código.</p>
+        <div class="hero-buttons">
+          <a href="#cta" class="btn-primary btn-large">Baixar app</a>
+          <a href="#how-it-works" class="btn-secondary btn-large">Ver demonstração</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- What is NoteTrack -->
+    <section class="section section-light" id="about">
+      <div class="container">
+        <div class="content-grid">
+          <div class="content-text">
+            <h2>O que é o NoteTrack?</h2>
+            <p>O NoteTrack é um aplicativo de anotações avançado que combina a simplicidade de um bloco de notas com o poder de um sistema de versionamento.</p>
+            <p>Cada vez que você edita uma nota, o NoteTrack registra um commit com mensagem e conteúdo daquele momento. Assim, você pode entender como sua ideia nasceu, evoluiu e onde talvez ela tenha se perdido — e até recuperar versões anteriores.</p>
+            <ul class="features-list">
+              <li>Editor de texto rico com formatações</li>
+              <li>Organização por pastas</li>
+              <li>Histórico de alterações em formato de commits</li>
+              <li>Armazenamento 100% local com Hive</li>
+              <li>Temas claro, escuro e automático</li>
+            </ul>
+          </div>
+          <div class="content-image">
+            <div class="mockup-placeholder">
+              <svg viewBox="0 0 400 500" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect width="400" height="500" rx="20" fill="#0F172A"/>
+                <rect x="20" y="20" width="360" height="60" rx="8" fill="#1E293B"/>
+                <rect x="20" y="100" width="360" height="380" rx="8" fill="#1E293B"/>
+                <rect x="40" y="120" width="200" height="20" rx="4" fill="#4F46E5"/>
+                <rect x="40" y="160" width="320" height="12" rx="4" fill="#334155"/>
+                <rect x="40" y="190" width="280" height="12" rx="4" fill="#334155"/>
+                <rect x="40" y="220" width="300" height="12" rx="4" fill="#334155"/>
+              </svg>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="section section-dark" id="features">
+      <div class="container">
+        <h2 class="section-title">Principais funcionalidades</h2>
+        <div class="features-grid">
+          <div class="feature-card">
+            <div class="feature-icon">📝</div>
+            <h3>Editor rico de notas</h3>
+            <p>Negrito, itálico, listas e outros recursos de formatação para uma experiência confortável de escrita.</p>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon">📁</div>
+            <h3>Pastas para organizar</h3>
+            <p>Crie pastas para projetos, matérias, clientes ou áreas da vida. Organize tudo do seu jeito.</p>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon">🔄</div>
+            <h3>Histórico de commits</h3>
+            <p>Cada edição gera um commit com mensagem, data e conteúdo. Compare versões e recupere o que precisar.</p>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon">📊</div>
+            <h3>Histórico global</h3>
+            <p>Veja todos os commits do app em uma linha do tempo. Acompanhe o que você mexeu e quando.</p>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon">🌓</div>
+            <h3>Modo claro e escuro</h3>
+            <p>Tema claro para o dia, escuro para a noite, ou automático seguindo o sistema.</p>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon">🔒</div>
+            <h3>100% offline</h3>
+            <p>Todos os dados ficam no dispositivo com Hive. Privacidade total e acesso mesmo sem internet.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- How it Works -->
+    <section class="section section-light" id="how-it-works">
+      <div class="container">
+        <h2 class="section-title">Como funciona</h2>
+        <div class="steps-grid">
+          <div class="step-card">
+            <div class="step-number">1</div>
+            <h3>Crie uma nota</h3>
+            <p>Comece escrevendo suas ideias em uma nota dentro de uma pasta organizada.</p>
+          </div>
+
+          <div class="step-card">
+            <div class="step-number">2</div>
+            <h3>Edite e salve com commit</h3>
+            <p>Ao salvar, adicione uma mensagem de commit descrevendo o que mudou.</p>
+          </div>
+
+          <div class="step-card">
+            <div class="step-number">3</div>
+            <h3>Consulte o histórico</h3>
+            <p>Veja todas as versões anteriores, compare mudanças e recupere conteúdo quando precisar.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Who is it for -->
+    <section class="section section-dark" id="who-is-it-for">
+      <div class="container">
+        <h2 class="section-title">Para quem é o NoteTrack?</h2>
+        <div class="audience-grid">
+          <div class="audience-card">
+            <h3>🎓 Estudantes</h3>
+            <p>Registre a evolução de resumos, trabalhos e TCC. Veja como suas ideias amadureceram.</p>
+          </div>
+
+          <div class="audience-card">
+            <h3>👨‍💻 Desenvolvedores</h3>
+            <p>Pense em commits, mas para suas ideias. Anote arquiteturas, rascunhos e conceitos técnicos.</p>
+          </div>
+
+          <div class="audience-card">
+            <h3>✍️ Criadores de conteúdo</h3>
+            <p>Revise roteiros, posts e artigos várias vezes. Acompanhe cada versão do seu conteúdo.</p>
+          </div>
+
+          <div class="audience-card">
+            <h3>💼 Profissionais</h3>
+            <p>Veja o caminho da ideia, não apenas o resultado final. Documente seu processo de pensamento.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA Final -->
+    <section class="section section-cta" id="cta">
+      <div class="container">
+        <div class="cta-content">
+          <h2>Comece a versionar suas ideias hoje</h2>
+          <p>Baixe o NoteTrack e descubra uma nova forma de organizar seu pensamento.</p>
+          <a href="#" class="btn-primary btn-large">Começar agora</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <p>&copy; 2025 NoteTrack. Todos os direitos reservados.</p>
+      </div>
+    </footer>
+  </body>
+</html>
